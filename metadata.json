@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Cloud Storage Planner",
+  "description": "Interactive visualizer, simulator, and AI planner for futuristic, high-dimensional quantum-entangled cloud storage systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
